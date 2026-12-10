@@ -4,15 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Entrayn — Progress that compounds.</title>
-<script src="https://app.termly.io/resource-blocker/a99b93a9-1b7b-4818-bd18-06ebfd9cb36d?autoBlock=on"></script>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/entrayn-icon-only.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="Entrayn — the coaching platform where every session makes the next one smarter. Progress that compounds.">
+<meta name="description" content="Entrayn — A training app for one-to-one and online strength coaches. Plan every client&rsquo;s blocks on one timeline. See what they actually lifted, next to every exercise.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://entrayn.io">
 <meta property="og:title" content="Entrayn — Progress that compounds.">
-<meta property="og:description" content="The coaching platform where every session makes the next one smarter.">
+<meta property="og:description" content="A training app for one-to-one and online strength coaches. Plan every client&rsquo;s blocks on one timeline. See what they actually lifted, next to every exercise.">
 <meta property="og:image" content="https://entrayn.io/brand/entrayn-og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,7 +45,7 @@ nav {
   box-shadow:none;
   padding:0 48px; height:68px;
   display:flex; align-items:center; justify-content:space-between;
-  transition:all 0.3s ease;
+  transition:background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
 nav.nav-scrolled {
   background:rgba(245,245,244,0.95);
@@ -83,7 +82,7 @@ nav.nav-scrolled .nav-links a:hover { color:#1a1a18; }
 }
 nav.nav-scrolled .nav-signin { color:#57564f !important; }
 
-/* ── Sign up CTA ── */
+/* ── Join the beta CTA ── */
 .nav-cta {
   padding:9px 20px; border-radius:6px;
   font-size:14px !important; font-weight:600 !important;
@@ -414,7 +413,7 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
   .nav-links {
     display:none; position:absolute; top:68px; left:0; right:0;
     flex-direction:column; align-items:stretch; gap:0;
-    background:rgba(245,245,244,0.98); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    background:#f5f5f4; /* N-326: solid, so the headline never shows through the open menu */
     border-bottom:1px solid var(--border); box-shadow:0 14px 28px rgba(0,0,0,.12);
     padding:6px 20px 14px;
   }
@@ -424,7 +423,7 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
   .nav-links li:last-child a { border-bottom:none; }
   .nav-links .nav-signin { color:#1a1a18 !important; }
   /* Open state → solid bar + dark logo/burger for cohesion */
-  nav.nav-open { background:rgba(245,245,244,0.98); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); }
+  nav.nav-open { background:#f5f5f4; }
   nav.nav-open .nav-logo-wordmark { fill:#085041; }
   nav.nav-open .nav-toggle span { background:#085041; }
   nav.nav-open .nav-toggle span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
@@ -476,6 +475,7 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
 /* ── Finer tuning for small phones (≤480px) ── */
 @media (max-width:480px) {
   .hero-headline span:first-child { font-size:32px !important; }
+  #nav-logo-img { width:150px; height:auto; }
   .pricing-tabs { width:100%; }
   .ptab { flex:1; text-align:center; }
 }
@@ -500,10 +500,9 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
       <li><a href="#for-pts">For Coaches</a></li>
       <li><a href="#for-clients">For Clients</a></li>
       <li><a href="#for-studios">For Studios</a></li>
-      <li><a href="#pricing">Pricing</a></li>
       <li><a href="https://entrayn.app/login" class="nav-signin">Sign in</a></li>
     </ul>
-    <a href="https://entrayn.app/signup" class="nav-cta">Sign up</a>
+    <a href="mailto:hello@entrayn.app?subject=Entrayn%20private%20beta" class="nav-cta">Join the beta</a>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </nav>
@@ -513,15 +512,14 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
   <div class="hero-inner">
     <div>
       <h1 class="hero-headline">
-        <span style="display:block;font-size:clamp(56px,6.2vw,120px);font-weight:700;color:#ffffff;line-height:1.0;letter-spacing:-0.03em;margin-bottom:20px;">Stop building programmes.</span>
-        <span style="display:block;font-size:clamp(28px,2.9vw,58px);font-weight:400;color:rgba(255,255,255,0.75);line-height:1.2;letter-spacing:-0.01em;">Every session logged makes the next one <em>smarter.</em></span>
+        <span style="display:block;font-size:clamp(56px,6.2vw,120px);font-weight:700;color:#ffffff;line-height:1.0;letter-spacing:-0.03em;margin-bottom:20px;">Stop rebuilding spreadsheets.</span>
+        <span style="display:block;font-size:clamp(28px,2.9vw,58px);font-weight:400;color:rgba(255,255,255,0.75);line-height:1.2;letter-spacing:-0.01em;">Plan every client&rsquo;s blocks on <em>one timeline.</em></span>
       </h1>
-      <p class="hero-sub">Entrayn Intelligence is your co-pilot. You focus on the coaching. It takes care of the rest.</p>
+      <p class="hero-sub">See what they actually lifted, next to every exercise. Built with working PTs, for one-to-one and online strength coaches.</p>
       <div style="display:flex;gap:14px;flex-wrap:wrap;">
-        <a href="https://entrayn.app/signup?role=pt" style="display:inline-block;padding:14px 28px;background:var(--green-mid);color:white;font-size:15px;font-weight:600;font-family:'DM Sans',sans-serif;border-radius:6px;text-decoration:none;">Sign up as a coach →</a>
-        <a href="https://entrayn.app/signup?role=client" style="display:inline-block;padding:14px 28px;background:rgba(255,255,255,0.1);color:white;font-size:15px;font-weight:600;font-family:'DM Sans',sans-serif;border-radius:6px;text-decoration:none;border:1px solid rgba(255,255,255,0.25);">Sign up to train →</a>
+        <a href="mailto:hello@entrayn.app?subject=Entrayn%20private%20beta" style="display:inline-block;padding:14px 28px;background:var(--green-mid);color:white;font-size:15px;font-weight:600;font-family:'DM Sans',sans-serif;border-radius:6px;text-decoration:none;">Join the private beta: message us &rarr;</a>
       </div>
-      <p class="hero-note">Free to get started. No credit card required.</p>
+      <p class="hero-note">A small private beta for strength coaches in Australia.</p>
     </div>
 
     <!-- DEVICES: real screenshots from the demo account (5 Nov 2026). Coach on the laptop, athlete on the phone; they change together. -->
@@ -533,7 +531,6 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
           <img class="hero-shot active" src="shots/desk-today.webp" alt="The coach Today page: who needs attention, with a pain flag first" width="1440" height="900" decoding="async">
           <img class="hero-shot" src="shots/desk-clients.webp" alt="The coach clients list: every athlete’s week, adherence, check-ins and flags" width="1440" height="900" loading="lazy" decoding="async">
           <img class="hero-shot" src="shots/desk-athlete.webp" alt="An athlete page for the coach: the coaching briefing next to the messages" width="1440" height="900" loading="lazy" decoding="async">
-          <img class="hero-shot" src="shots/desk-calendar.webp" alt="The coach week view: strength and running sessions side by side" width="1440" height="900" loading="lazy" decoding="async">
           </div>
         </div>
         <div class="phone" aria-label="Athlete view on a phone">
@@ -541,7 +538,6 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
           <img class="hero-shot active" src="shots/phone-home.webp" alt="An athlete home screen: this week, block progress and a completed check-in" width="393" height="852" decoding="async">
           <img class="hero-shot" src="shots/phone-logger.webp" alt="The workout logger: sets, weights and what the athlete lifted last time" width="393" height="852" loading="lazy" decoding="async">
           <img class="hero-shot" src="shots/phone-progress.webp" alt="An athlete’s strength chart: back squat up 9 kg since October" width="393" height="852" loading="lazy" decoding="async">
-          <img class="hero-shot" src="shots/phone-week.webp" alt="An athlete’s week: done and upcoming sessions" width="393" height="852" loading="lazy" decoding="async">
           </div>
         </div>
       </div>
@@ -549,7 +545,6 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
         <button class="carousel-pill active" onclick="goTo(0)" aria-label="Show screen 1"></button>
         <button class="carousel-pill" onclick="goTo(1)" aria-label="Show screen 2"></button>
         <button class="carousel-pill" onclick="goTo(2)" aria-label="Show screen 3"></button>
-        <button class="carousel-pill" onclick="goTo(3)" aria-label="Show screen 4"></button>
       </div>
     </div>
 
@@ -560,8 +555,8 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
 <section id="problem">
   <div class="container">
     <div class="problem-inner">
-      <p class="problem-text">Coaches spend hours building programmes manually — then coach blind because their software doesn't tell them what it knows. <em>Your client logged every session this week. Did your platform tell you anything useful?</em></p>
-      <p class="problem-detail">Entrayn closes the gap between what your client does and what you know as their trainer. <strong>Every session, every check-in, every metric — synthesised into a coaching brief before you even pick up your phone.</strong> So you spend less time building spreadsheets and more time doing what you got into this for.</p>
+      <p class="problem-text">Coaches rebuild the same spreadsheets every month, then plan the next block without seeing what their clients actually did. <em>Your client trained three times this week. Can you see what they lifted?</em></p>
+      <p class="problem-detail">Entrayn keeps the plan and the logged sessions in one place. <strong>Your clients log their sets on their phone, and you see what they actually lifted next to every exercise when you plan the next block.</strong> So you spend less time on spreadsheets and more time coaching.</p>
     </div>
   </div>
 </section>
@@ -569,32 +564,32 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
 <!-- ════════ FLYWHEEL ════════ -->
 <section id="flywheel">
   <div class="flywheel-inner">
-    <p class="flywheel-eyebrow">The data flywheel</p>
-    <h2 class="flywheel-headline">The platform that gets smarter <em>every session.</em></h2>
+    <p class="flywheel-eyebrow">How it fits together</p>
+    <h2 class="flywheel-headline">The plan and what they actually did, <em>side by side.</em></h2>
     <div class="flywheel-grid">
       <div class="flywheel-step">
         <div class="flywheel-num">1</div>
-        <div class="flywheel-step-title">Client logs a session</div>
-        <p class="flywheel-step-body">Sets, reps, weights, check-in scores, energy, sleep, soreness — all captured in seconds after every session.</p>
+        <div class="flywheel-step-title">Plan the block</div>
+        <p class="flywheel-step-body">Lay out every client&rsquo;s blocks on one timeline, with the sessions and exercises for each week.</p>
       </div>
       <div class="flywheel-step">
         <div class="flywheel-num">2</div>
-        <div class="flywheel-step-title">AI synthesises the data</div>
-        <p class="flywheel-step-body">Entrayn reads adherence trends, recovery patterns, volume load, and PR history to build a picture no spreadsheet ever could.</p>
+        <div class="flywheel-step-title">Client logs the session</div>
+        <p class="flywheel-step-body">Sets, reps and weights on their phone, with what they lifted last time right there. Plus a quick daily check-in.</p>
       </div>
       <div class="flywheel-step">
         <div class="flywheel-num">3</div>
-        <div class="flywheel-step-title">Programme gets smarter</div>
-        <p class="flywheel-step-body">Weight suggestions improve. Rest day guidance adapts. The next block is built from actual data, not assumptions.</p>
+        <div class="flywheel-step-title">You see what they lifted</div>
+        <p class="flywheel-step-body">Next to every exercise: what was planned and what they actually did, session by session.</p>
       </div>
       <div class="flywheel-step">
         <div class="flywheel-num">4</div>
-        <div class="flywheel-step-title">Coach with context</div>
-        <p class="flywheel-step-body">Before every session the coach gets a plain-English briefing: what happened this week, what to focus on, what the data says.</p>
+        <div class="flywheel-step-title">Plan the next one</div>
+        <p class="flywheel-step-body">When a block is ending, Entrayn tells you, and you build the next one with every lift in front of you.</p>
       </div>
     </div>
     <div class="flywheel-moat">
-      <p class="flywheel-moat-text"><strong>Your training history is irreplaceable.</strong> Unlike any other coaching platform, Entrayn gets more valuable the longer you use it. Every block your client completes is data that makes the next block smarter. That history lives here — and it compounds.</p>
+      <p class="flywheel-moat-text"><strong>Every block in one place.</strong> No more digging through old spreadsheets to find what a client squatted last month. Their whole training history stays with them, block after block.</p>
     </div>
   </div>
 </section>
@@ -603,27 +598,27 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
 <section id="how">
   <div class="container">
     <p class="eyebrow">How it works</p>
-    <h2 class="section-headline">Up and running in minutes.</h2>
+    <h2 class="section-headline">How it works.</h2>
     <div class="steps-grid">
       <div>
         <div class="step-num">01</div>
         <div class="step-title">Add your clients</div>
-        <p class="step-body">Invite clients to the platform. They complete a quick onboarding — goals, available days, preferred time, any injuries or notes you need to know.</p>
+        <p class="step-body">Invite your clients. They tell you their goals, the days they can train and anything else you need to know.</p>
       </div>
       <div>
         <div class="step-num">02</div>
-        <div class="step-title">AI builds the programme</div>
-        <p class="step-body">Describe your client in plain English. The AI generates a complete, structured training block in seconds — tailored to their goal, equipment, and history.</p>
+        <div class="step-title">Build the block</div>
+        <p class="step-body">Write the programme yourself, from your own exercises and templates, and put it on the client&rsquo;s timeline.</p>
       </div>
       <div>
         <div class="step-num">03</div>
-        <div class="step-title">Client logs everything</div>
-        <p class="step-body">Sessions, check-ins, energy, sleep, soreness — your client logs it all in the app. You see it the moment it happens.</p>
+        <div class="step-title">Client logs every session</div>
+        <p class="step-body">Sets, reps, weights and a daily check-in, on their phone. You see it as soon as they save it.</p>
       </div>
       <div>
         <div class="step-num">04</div>
-        <div class="step-title">Gets smarter over time</div>
-        <p class="step-body">Each block builds on the last. AI insights improve. Weight suggestions sharpen. The longer a client trains on Entrayn, the better their programme gets.</p>
+        <div class="step-title">Coach from what happened</div>
+        <p class="step-body">See who needs you today, message them in one place, and plan the next block from what they actually lifted.</p>
       </div>
     </div>
   </div>
@@ -635,59 +630,50 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
     <div class="two-col">
       <div>
         <p class="eyebrow">For coaches</p>
-        <h2 class="section-headline" style="margin-bottom:40px;">You used to spend two hours building a programme. <em>Now you spend twenty minutes reviewing one.</em></h2>
+        <h2 class="section-headline" style="margin-bottom:40px;">Your programmes, your clients&rsquo; logs and your messages. <em>In one place.</em></h2>
         <div class="feature-list">
           <div class="feature-item">
-            <div class="feature-title">AI programme generation</div>
-            <p class="feature-body">Describe your client in plain English and the AI generates a complete programme in seconds — structured blocks, progressive overload, tailored to their goal, experience, equipment, and any injuries.</p>
+            <div class="feature-title">Blocks on one timeline</div>
+            <p class="feature-body">Plan every client&rsquo;s blocks on one timeline, and see at a glance whose block is ending.</p>
           </div>
           <div class="feature-item">
-            <div class="feature-title">Pre-session coaching brief</div>
-            <p class="feature-body">Before every session, Entrayn gives you a plain-English briefing on each client: adherence this week, sleep and energy trends, PRs hit, what to focus on today. You walk in knowing everything.</p>
+            <div class="feature-title">What they actually lifted</div>
+            <p class="feature-body">Next to every exercise, see what your client actually lifted, set by set, and how their strength has moved over the block.</p>
           </div>
           <div class="feature-item">
-            <div class="feature-title">Client roster with live adherence</div>
-            <p class="feature-body">See every client at a glance. Who's on track, who needs a check-in, who hit a PR this week — without digging through messages or memory.</p>
+            <div class="feature-title">Who needs you today</div>
+            <p class="feature-body">One list of who is falling behind, whose block ends this week and whose check-in needs a look, with the most urgent first.</p>
           </div>
           <div class="feature-item">
-            <div class="feature-title">Simple plans. No per-client fees.</div>
-            <p class="feature-body">One monthly price per plan, in Australian dollars. Up to 20 clients on Base, 50 on Pro, or no limit on Pro Unlimited. No per-client fees and no paid add-ons.</p>
-          </div>
-        </div>
-        <div class="pt-callout">
-          <div class="pt-callout-lbl">Coaching plans · AUD</div>
-          <div class="pt-tiers">
-            <div><div class="pt-tier-name">Base</div><div class="pt-tier-price">$49<span>/mo</span></div><div class="pt-tier-note">Up to 20 clients</div></div>
-            <div><div class="pt-tier-name">Pro</div><div class="pt-tier-price">$79<span>/mo</span></div><div class="pt-tier-note">Up to 50 clients</div></div>
-            <div><div class="pt-tier-name">Pro Unlimited</div><div class="pt-tier-price">$99<span>/mo</span></div><div class="pt-tier-note">No client limit</div></div>
+            <div class="feature-title">Messages in one place</div>
+            <p class="feature-body">Talk to each client next to their programme, instead of across texts, DMs and email.</p>
           </div>
         </div>
       </div>
       <div>
-        <div class="insights-panel">
+        <div class="insights-panel" aria-label="Example: what a client actually lifted">
           <div class="ins-header">
-            <div><div class="ins-title">James M. — Insights</div><div class="ins-sub">Strength · 3 days/wk</div></div>
-            <div class="ins-refresh">↻ Refresh</div>
+            <div><div class="ins-title">Sophie T. — Full body C</div><div class="ins-sub">Strength block · week 5 of 8</div></div>
           </div>
           <div class="ins-card">
-            <div class="ins-card-lbl">✦ AI Insight</div>
-            <div class="ins-card-title">Low Adherence Despite Good Recovery Scores</div>
+            <div class="ins-card-lbl">Last time · Trap bar deadlift</div>
+            <div class="ins-card-title">Planned 4 &times; 3&ndash;5 &middot; lifted 97.5 kg</div>
             <ul class="ins-bullets">
-              <li>James hit only 1 of 3 sessions this week</li>
-              <li>Sleep and energy scores high — recovery isn't the barrier</li>
-              <li>Check in on scheduling or motivation blockers this week</li>
-              <li>No PRs logged yet — consistency needed before progress shows</li>
+              <li>Set 1: 97.5 kg &times; 5</li>
+              <li>Set 2: 97.5 kg &times; 3</li>
+              <li>Set 3: 97.5 kg &times; 4</li>
+              <li>Set 4: 97.5 kg &times; 3</li>
             </ul>
           </div>
-          <div style="font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-sec);margin-bottom:8px;">Check-in Trends · 7 days</div>
+          <div style="font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-sec);margin-bottom:8px;">Today&rsquo;s check-in</div>
           <div class="ins-row">
-            <div class="ins-ci"><div class="ins-ci-n">4.0<span>/5</span></div><div class="ins-ci-l">Soreness</div></div>
-            <div class="ins-ci"><div class="ins-ci-n">4.5<span>/5</span></div><div class="ins-ci-l">Sleep</div></div>
-            <div class="ins-ci"><div class="ins-ci-n">4.5<span>/5</span></div><div class="ins-ci-l">Energy</div></div>
+            <div class="ins-ci"><div class="ins-ci-n" style="font-size:15px">Good</div><div class="ins-ci-l">Energy</div></div>
+            <div class="ins-ci"><div class="ins-ci-n" style="font-size:15px">Good</div><div class="ins-ci-l">Sleep</div></div>
+            <div class="ins-ci"><div class="ins-ci-n" style="font-size:15px">None</div><div class="ins-ci-l">Soreness</div></div>
           </div>
           <div class="ins-vol">
-            <div><div class="ins-vol-lbl">Volume this week</div><div class="ins-vol-sub">No prior week to compare</div></div>
-            <div class="ins-vol-n">7,490 kg</div>
+            <div><div class="ins-vol-lbl">Back squat</div><div class="ins-vol-sub">Up 9 kg since October</div></div>
+            <div class="ins-vol-n">90 kg</div>
           </div>
         </div>
       </div>
@@ -699,17 +685,17 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
 <section id="for-clients">
   <div class="container">
     <p class="eyebrow">For clients</p>
-    <h2 class="section-headline">Training that learns from you.</h2>
+    <h2 class="section-headline">Your coach&rsquo;s programme, on your phone.</h2>
     <div class="clients-grid">
       <div class="client-card">
         <div class="client-tag">Training with a coach</div>
-        <h3 class="client-card-title">Your programme, your progress — all in one place.</h3>
-        <p class="client-card-body">When your trainer uses Entrayn, you get the full client app included at no extra cost. See your sessions, log your sets, check in daily, and watch your progress compound. Your coach sees everything in real time.</p>
+        <h3 class="client-card-title">Your programme and your progress, in one place.</h3>
+        <p class="client-card-body">When your coach uses Entrayn, you see your sessions, log your sets with what you lifted last time right there, and see your strength move over the block. Your coach sees it as soon as you save it.</p>
       </div>
       <div class="client-card">
-        <div class="client-tag">Training solo</div>
-        <h3 class="client-card-title">A programme that gets smarter every session.</h3>
-        <p class="client-card-body">No coach? Entrayn builds your programme from your goals and available days — then learns from your check-ins, session logs, and progress over time. The longer you train on Entrayn, the more accurate and personalised your plan becomes. No guesswork. No plateaus.</p>
+        <div class="client-tag">Check-ins and messages</div>
+        <h3 class="client-card-title">Tell your coach how you&rsquo;re going.</h3>
+        <p class="client-card-body">A quick daily check-in on energy, sleep, stress and soreness goes straight to your coach, and you can message them next to your programme.</p>
       </div>
     </div>
   </div>
@@ -720,107 +706,10 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
   <div class="container">
     <div style="max-width:720px">
       <p class="eyebrow">For gyms & studios</p>
-      <h2 class="section-headline" style="margin-bottom:32px;">One platform. Your whole team. Your brand.</h2>
+      <h2 class="section-headline" style="margin-bottom:32px;">Got a team of trainers?</h2>
       <div style="width:40px;height:2px;background:var(--green-light);margin-bottom:36px;"></div>
-      <p class="studios-body"><strong>Each trainer in your team gets their own Entrayn coaching plan</strong>, with their own dashboard and client roster, and your logo and colour in their clients&rsquo; app on Pro. Your clients use the app free. A single team plan with a studio-wide view is on the way. In the meantime, talk to us about setting up your trainers.</p>
-      <a href="mailto:hello@entrayn.app" class="text-link">Running a gym with several trainers? Talk to us →</a>
-    </div>
-  </div>
-</section>
-
-<!-- ════════ PRICING ════════ -->
-<section id="pricing">
-  <div class="container">
-    <p class="eyebrow">Pricing</p>
-    <h2 class="section-headline">Simple pricing, in Australian dollars.</h2>
-
-    <div class="pricing-tabs">
-      <button class="ptab active" onclick="switchTab('pt',this)">For Coaches</button>
-      <button class="ptab" onclick="switchTab('client',this)">For Clients</button>
-    </div>
-
-    <!-- PT Panel (prices from entrayn.app src/lib/planPrices.ts — keep them matching; 6 Nov 2026) -->
-    <div class="pricing-panel active" id="panel-pt">
-      <div class="pricing-grid">
-        <div class="pc">
-          <div class="pc-name">Base</div>
-          <div class="pc-price" id="pp-base">$49</div>
-          <div class="pc-period">per month</div>
-          <div class="pc-div"></div>
-          <ul class="pc-features">
-            <li>Up to 20 clients</li>
-            <li>AI programme builder</li>
-            <li>Client app included</li>
-            <li>Session logging &amp; check-ins</li>
-            <li>Progress tracking</li>
-            <li>Email support</li>
-            <li class="off">Your logo &amp; brand colour</li>
-          </ul>
-          <a href="https://entrayn.app/signup?role=pt" class="pc-btn">Start free trial</a>
-        </div>
-        <div class="pc featured">
-          <div class="pc-badge">Most popular</div>
-          <div class="pc-name">Pro</div>
-          <div class="pc-price" id="pp-pro">$79</div>
-          <div class="pc-period">per month</div>
-          <div class="pc-div"></div>
-          <ul class="pc-features">
-            <li>Up to 50 clients</li>
-            <li>Everything in Base</li>
-            <li>AI insights per client</li>
-            <li>Your logo &amp; brand colour in your athletes&rsquo; app and invites</li>
-            <li>Email support</li>
-          </ul>
-          <a href="https://entrayn.app/signup?role=pt" class="pc-btn">Start free trial</a>
-        </div>
-        <div class="pc">
-          <div class="pc-name">Pro Unlimited</div>
-          <div class="pc-price" id="pp-unl">$99</div>
-          <div class="pc-period">per month</div>
-          <div class="pc-div"></div>
-          <ul class="pc-features">
-            <li>No client limit</li>
-            <li>Everything in Pro</li>
-            <li>Email support</li>
-          </ul>
-          <a href="https://entrayn.app/signup?role=pt" class="pc-btn">Start free trial</a>
-        </div>
-      </div>
-      <p class="pricing-note">Prices in Australian dollars. 30-day free trial, no card needed. Pay yearly and get 2 months free. Your clients&rsquo; app is included at no cost to them.</p>
-      <p class="pricing-note">Running a gym or studio with several trainers? <a href="mailto:hello@entrayn.app?subject=Gym%20or%20studio" style="color:var(--green-dark);text-decoration:underline">Talk to us</a>.</p>
-    </div>
-
-    <!-- Client Panel -->
-    <div class="pricing-panel" id="panel-client">
-      <div class="pricing-grid two">
-        <div class="pc pc-connected">
-          <div class="pc-name" style="color:var(--green-dark)">Connected to a coach</div>
-          <div class="pc-price" style="color:var(--green-dark)">Free</div>
-          <div class="pc-period">included with your coach&rsquo;s plan</div>
-          <div class="pc-div" style="background:rgba(8,80,65,.12)"></div>
-          <ul class="pc-features">
-            <li style="color:var(--text)">Your coach&rsquo;s programme, live</li>
-            <li style="color:var(--text)">Session logging</li>
-            <li style="color:var(--text)">Progress tracking</li>
-            <li style="color:var(--text)">Daily check-ins</li>
-            <li style="color:var(--text)">Messages with your coach</li>
-          </ul>
-          <div style="padding-top:8px;font-size:13px;color:var(--green-dark);font-weight:500;text-align:center;margin-top:auto;">Ask your coach about Entrayn</div>
-        </div>
-        <div class="pc">
-          <div class="pc-name">Training on your own</div>
-          <div class="pc-price" style="font-size:32px">Coming soon</div>
-          <div class="pc-period">for people without a coach</div>
-          <div class="pc-div"></div>
-          <ul class="pc-features">
-            <li>Build your own programme, or let Entrayn build one</li>
-            <li>Session logging and progress</li>
-            <li>Check-ins and safety prompts</li>
-          </ul>
-          <a href="mailto:hello@entrayn.app?subject=Training%20on%20my%20own" class="pc-btn pc-free-btn">Tell me when it opens</a>
-        </div>
-      </div>
-      <p class="pricing-note">Anyone connected to a coach on Entrayn uses the app free.</p>
+      <p class="studios-body"><strong>Each trainer in your team gets their own dashboard and client list</strong>, with their own programmes, logs and messages. A single team view for the whole studio isn&rsquo;t built yet. If you run a gym with several trainers, talk to us about the private beta.</p>
+      <a href="mailto:hello@entrayn.app?subject=Entrayn%20private%20beta%20(gym%20or%20studio)" class="text-link">Running a gym with several trainers? Talk to us &rarr;</a>
     </div>
   </div>
 </section>
@@ -852,31 +741,23 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
     <div class="faq-list">
       <div class="faq-item">
         <div class="faq-q" onclick="faq(this)">Does Entrayn replace my job as a coach?<span class="faq-icon">+</span></div>
-        <div class="faq-a">No — and that's the whole point. Coaches got into this because they love coaching people, not building spreadsheets. Entrayn handles programme design and data synthesis so you can spend your time on what actually matters: the relationship, the accountability, the coaching moments. The AI is the engine. You're the expert and the human. Together you deliver better outcomes than either could alone.</div>
+        <div class="faq-a">No. You write the programmes and you make the calls. Entrayn keeps the plan, what your clients actually lifted and your messages in one place, so you can see what happened and coach from it.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="faq(this)">Is Entrayn free for my clients?<span class="faq-icon">+</span></div>
-        <div class="faq-a">Yes. Clients connected to a coach on Entrayn use the app at no cost to them — it's included in your coaching plan. A version for people training without a coach is coming soon.</div>
+        <div class="faq-q" onclick="faq(this)">Who is the private beta for?<span class="faq-icon">+</span></div>
+        <div class="faq-a">One-to-one and online strength coaches in Australia. It&rsquo;s a small group, and we want to hear what&rsquo;s annoying so we can fix it.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="faq(this)">What happens when I join the waitlist?<span class="faq-icon">+</span></div>
-        <div class="faq-a">You'll receive a confirmation and be among the first to access Entrayn when we launch. Early access members are offered a locked-in price before we move to standard pricing.</div>
+        <div class="faq-q" onclick="faq(this)">How do I join?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Email us at <a href="mailto:hello@entrayn.app?subject=Entrayn%20private%20beta" style="color:var(--green-dark);text-decoration:underline">hello@entrayn.app</a> and we&rsquo;ll find a time to talk.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="faq(this)">How does the AI programme builder work?<span class="faq-icon">+</span></div>
-        <div class="faq-a">Describe your client in plain English — their goal, training age, available days, equipment, any injuries — and Entrayn generates a complete, structured training block in seconds. You review it, adjust anything you like, and publish it to the client. As the client logs sessions and check-ins, the AI refines weight suggestions, rest day guidance, and coaching insights block by block.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" onclick="faq(this)">What makes Entrayn different from Everfit or TrueCoach?<span class="faq-icon">+</span></div>
-        <div class="faq-a">Price, for a start: Entrayn costs a fraction of the big platforms, in Australian dollars, with no per-client fees or paid add-ons. But the deeper difference is the data flywheel: Entrayn gets more valuable the longer a client trains on it. Their accumulated session history, check-in data, and progress trends make every subsequent programme smarter. No other platform does this.</div>
+        <div class="faq-q" onclick="faq(this)">What do my clients use?<span class="faq-icon">+</span></div>
+        <div class="faq-a">Entrayn in the browser on their phone: their programme, set logging with what they lifted last time, a daily check-in and messages with you.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="faq(this)">Is my data secure?<span class="faq-icon">+</span></div>
-        <div class="faq-a">Yes. Entrayn is built on Supabase with row-level security — each trainer and client only ever sees their own data. Your client data is never used to train third-party AI models.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" onclick="faq(this)">When does Entrayn launch?<span class="faq-icon">+</span></div>
-        <div class="faq-a">Entrayn is live now. Sign up free at entrayn.app and get started today. No credit card required.</div>
+        <div class="faq-a">Entrayn is built on Supabase with row-level security, so each trainer and client only ever sees their own data.</div>
       </div>
     </div>
   </div>
@@ -884,13 +765,11 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
 
 <!-- ════════ FINAL CTA ════════ -->
 <section id="final-cta">
-  <h2 class="cta-headline">Ready to run a smarter practice?</h2>
-  <p class="cta-sub">Join coaches and athletes already training on Entrayn.</p>
+  <h2 class="cta-headline">Want to try it with your clients?</h2>
+  <p class="cta-sub">We&rsquo;re opening a small private beta for strength coaches in Australia. Message us and let&rsquo;s talk.</p>
   <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:14px;">
-    <a href="https://entrayn.app/signup?role=pt" style="display:inline-block;padding:15px 32px;background:var(--green-mid);color:white;font-size:15px;font-weight:600;font-family:'DM Sans',sans-serif;border-radius:6px;text-decoration:none;">I’m a coach →</a>
-    <a href="https://entrayn.app/signup?role=client" style="display:inline-block;padding:15px 32px;background:rgba(255,255,255,0.1);color:white;font-size:15px;font-weight:600;font-family:'DM Sans',sans-serif;border-radius:6px;text-decoration:none;border:1px solid rgba(255,255,255,0.2);">I’m training →</a>
+    <a href="mailto:hello@entrayn.app?subject=Entrayn%20private%20beta" style="display:inline-block;padding:15px 32px;background:var(--green-mid);color:white;font-size:15px;font-weight:600;font-family:'DM Sans',sans-serif;border-radius:6px;text-decoration:none;">Join the private beta: message us &rarr;</a>
   </div>
-  <p class="final-note">Free to get started. No credit card required.</p>
 </section>
 
 <!-- ════════ FOOTER ════════ -->
@@ -929,14 +808,6 @@ track.addEventListener('mouseenter', stopAuto);
 track.addEventListener('mouseleave', startAuto);
 startAuto();
 
-// ── PRICING TABS ──
-function switchTab(tab, btn) {
-  document.querySelectorAll('.ptab').forEach(t=>t.classList.remove('active'));
-  document.querySelectorAll('.pricing-panel').forEach(p=>p.classList.remove('active'));
-  btn.classList.add('active');
-  document.getElementById('panel-'+tab).classList.add('active');
-}
-
 // ── FAQ ──
 function faq(el) {
   const item=el.closest('.faq-item'), open=item.classList.contains('open');
@@ -946,7 +817,7 @@ function faq(el) {
 
 // ── NAV SCROLL STATE ──
 const navEl     = document.querySelector('nav');
-const THRESHOLD = 80;
+const THRESHOLD = 2; // N-326: solid bar as soon as the page moves (was 80: the logo sat over the headline on phones)
 function updateNav() {
   navEl.classList.toggle('nav-scrolled', window.scrollY > THRESHOLD);
 }
