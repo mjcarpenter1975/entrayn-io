@@ -513,7 +513,7 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
   <div class="hero-inner">
     <div>
       <h1 class="hero-headline">
-        <span style="display:block;font-size:clamp(56px,6.2vw,120px);font-weight:700;color:#ffffff;line-height:1.0;letter-spacing:-0.03em;margin-bottom:20px;">Stop&nbsp;rebuilding spreadsheets.</span>
+        <span style="display:block;font-size:clamp(56px,6.2vw,120px);font-weight:700;color:#ffffff;line-height:1.0;letter-spacing:-0.03em;margin-bottom:20px;">Stop&nbsp;building spreadsheets.</span>
         <span style="display:block;font-size:clamp(28px,2.9vw,58px);font-weight:400;color:rgba(255,255,255,0.75);line-height:1.2;letter-spacing:-0.01em;">Plan every client&rsquo;s blocks on <em>one timeline.</em></span>
       </h1>
       <p class="hero-sub">See what they actually lifted, next to every exercise. Built with working PTs, for one-to-one and online strength coaches.</p>
@@ -523,14 +523,13 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
       <p class="hero-note">A small private beta for strength coaches in Australia.</p>
     </div>
 
-    <!-- DEVICES (N-327, 10 Dec 2026): laptop = the real Training Horizon and block builder, rendered from the app code with a made-up athlete (no real data); phone = athlete screenshots from the demo account (5 Nov 2026). They change together. -->
+    <!-- DEVICES (N-327, 10 Dec 2026): laptop = the real Training Horizon (timeline close-up, N-330), rendered from the app code with a made-up athlete (no real data); phone = athlete screenshots from the demo account (5 Nov 2026). They change together. -->
     <div class="hero-visual">
       <div class="devices" id="carousel">
         <div class="laptop" aria-label="Coach view on a laptop">
           <div class="laptop-bar"><span></span><span></span><span></span></div>
           <div class="laptop-screen">
-          <img class="hero-shot active" src="shots/laptop-horizon.webp" alt="The coach&rsquo;s Training Horizon: a made-up athlete&rsquo;s strength blocks on one timeline, under the season&rsquo;s stages and race day" width="1440" height="900" decoding="async">
-          <img class="hero-shot" src="shots/laptop-builder.webp" alt="A strength block open below the timeline: each day&rsquo;s exercises, sets, reps and rest, and the exercise library" width="1440" height="900" loading="lazy" decoding="async">
+          <img class="hero-shot active" src="shots/laptop-horizon.webp" alt="The coach&rsquo;s Training Horizon, close up: a made-up athlete&rsquo;s strength blocks on one timeline, under the season&rsquo;s stages, with a 10K race and race day" width="1440" height="900" decoding="async">
           </div>
         </div>
         <div class="phone" aria-label="Athlete view on a phone">
@@ -723,7 +722,7 @@ footer { background:#052e20; padding:44px 48px; display:flex; justify-content:sp
       </div>
       <div>
         <p class="founder-eyebrow">Why Entrayn exists</p>
-        <p class="founder-body">Entrayn started with a block that ran out. The founder was the client, partway through a training block, and nobody noticed it had ended, because a spreadsheet doesn't know. A week had to be added by hand. Entrayn is the tool built to close that gap.</p>
+        <p class="founder-body">Our founder was training for an event that mixed running and strength. His run coach watched the running, but nobody saw the whole load. When time got tight the strength work quietly dropped away, and he got injured. While he waited to run again he hired a PT, whose programmes lived in fiddly spreadsheets that showed one block at a time, never the road to the goal. Entrayn is the tool he wished his coaches had: every block on one timeline, and what the client actually did, in one place.</p>
         <p class="founder-pull">Built by someone who has been the client.</p>
         <div class="founder-sig">The Entrayn team</div>
       </div>
@@ -792,7 +791,8 @@ const pills    = document.querySelectorAll('.carousel-pill');
 let timer = null, dragging = false, dragX = 0;
 function goTo(n) {
   cur = (n + pills.length) % pills.length;
-  [lapShots, phShots, pills].forEach(list => list.forEach((el, i) => el.classList.toggle('active', i === cur)));
+  // N-330: one laptop picture (the timeline) stays put while the phone pictures change.
+  [lapShots, phShots, pills].forEach(list => list.forEach((el, i) => el.classList.toggle('active', i === cur % list.length)));
 }
 function next() { goTo(cur + 1); }
 function startAuto() { stopAuto(); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(next, 5000); }
