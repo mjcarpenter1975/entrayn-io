@@ -38,6 +38,20 @@
     {
       "src": "/cookies",
       "dest": "/cookies.html"
+    },
+    {
+      "src": "/coach-guide",
+      "dest": "/coach-guide.html",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      }
+    },
+    {
+      "src": "/coach-guide.html",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
+      "continue": true
     }
   ]
 }

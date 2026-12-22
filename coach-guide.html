@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Your first weeks with Entrayn</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/entrayn-icon-only.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{--green-dark:#0a6b52;--green-mid:#1D9E75;--green-light:#9FE1CB;--green-bg:#E1F5EE;--text:#1a1a18;--text-sec:#57564f;--border:#e0ddd8;--bg:#f5f5f4;--white:#ffffff;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(245,245,244,0.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);padding:0 48px;height:68px;display:flex;align-items:center;justify-content:space-between;}
+.nav-logo{display:flex;align-items:center;text-decoration:none;}
+.logo-lockup-wrap{display:inline-flex;flex-direction:column;gap:4px;}
+.logo-lockup-top{display:flex;align-items:center;gap:11px;}
+.logo-lockup-strapline{font-size:11.5px;letter-spacing:0.13em;line-height:1;font-weight:700;width:100%;}
+.logo-icon{width:36px;height:36px;background:var(--green-dark);border-radius:9px;display:flex;align-items:flex-end;justify-content:center;gap:2px;padding:7px 6px 6px;flex-shrink:0;}
+.logo-icon span{display:block;width:4px;border-radius:1px;}
+.logo-wordmark{font-size:27px;font-weight:700;letter-spacing:0.04em;line-height:1;}
+.nav-links{display:flex;align-items:center;gap:34px;list-style:none;}
+.nav-links a{font-size:14px;color:var(--text-sec);text-decoration:none;transition:color .2s;}
+.nav-links a:hover{color:var(--text);}
+.nav-cta{background:var(--green-dark);color:white !important;padding:9px 20px;border-radius:6px;font-size:14px !important;font-weight:600 !important;}
+.b1{background:#7ed9b4;}.b2{background:#3db88a;}.b3{background:#1d9068;}.b4{background:#0d6647;}
+.legal-wrap{max-width:760px;margin:0 auto;padding:120px 48px 96px;}
+.legal-eyebrow{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--green-mid);margin-bottom:16px;}
+.legal-title{font-family:'DM Serif Display',serif;font-size:clamp(36px,4vw,52px);line-height:1.08;letter-spacing:-.025em;color:var(--text);margin-bottom:12px;}
+.legal-updated{font-size:14px;color:var(--text-sec);margin-bottom:56px;padding-bottom:32px;border-bottom:1px solid var(--border);}
+.legal-section{margin-bottom:48px;}
+.legal-section h2{font-family:'DM Serif Display',serif;font-size:24px;color:var(--text);letter-spacing:-.02em;margin-bottom:14px;}
+.legal-section p{font-size:16px;color:var(--text-sec);line-height:1.75;margin-bottom:14px;}
+.legal-section ul{padding-left:20px;margin-bottom:14px;}
+.legal-section li{font-size:16px;color:var(--text-sec);line-height:1.75;margin-bottom:6px;}
+.legal-section a{color:var(--green-mid);text-decoration:none;}
+.legal-section a:hover{text-decoration:underline;}
+footer{background:#052e20;padding:44px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px;}
+.footer-logo-wrap{display:inline-flex;flex-direction:column;gap:4px;}
+.footer-logo-top{display:flex;align-items:center;gap:14px;}
+.logo-icon-lg{width:44px;height:44px;background:var(--green-dark);border-radius:11px;display:flex;align-items:flex-end;justify-content:center;gap:3px;padding:9px 7px 8px;flex-shrink:0;}
+.logo-icon-lg span{display:block;width:5px;border-radius:1px;}
+.footer-right{display:flex;flex-direction:column;gap:10px;align-items:flex-end;}
+.footer-copy{font-size:13px;color:rgba(255,255,255,.25);}
+.footer-links{display:flex;gap:20px;}
+.footer-links a{font-size:12px;color:rgba(255,255,255,.3);text-decoration:none;transition:color .2s;}
+.footer-links a:hover{color:rgba(255,255,255,.6);}
+@media(max-width:768px){nav{padding:0 20px;}.nav-links{display:none;}.legal-wrap{padding:100px 24px 64px;}footer{padding:32px 24px;flex-direction:column;align-items:flex-start;}.footer-right{align-items:flex-start;}}
+.guide-stage{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:28px 32px;margin-bottom:28px;}
+.guide-stage .when{font-size:14px;color:var(--green-dark);font-weight:600;margin-bottom:12px;}
+.legal-section li strong,.legal-section p strong{color:var(--text);}
+.btnname{font-weight:600;color:var(--text);white-space:nowrap;}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;background:var(--green-bg);padding:1px 6px;border-radius:5px;color:var(--text);}
+@media(max-width:768px){.guide-stage{padding:22px 20px;}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">
+    <img src="/brand/entrayn-logo.svg" width="165" height="28" alt="Entrayn" style="display:block;">
+  </a>
+  <ul class="nav-links">
+    <li><a href="/#for-pts">For PTs</a></li>
+    <li><a href="/#for-clients">For Clients</a></li>
+    <li><a href="mailto:hello@entrayn.app?subject=Entrayn%20private%20beta" class="nav-cta">Join the beta</a></li>
+  </ul>
+</nav>
+
+<div class="legal-wrap">
+  <p class="legal-eyebrow">For beta coaches</p>
+  <h1 class="legal-title">Your first weeks with Entrayn</h1>
+  <p class="legal-updated">Two stages. First you set up and practise on your own. Then, once we tell you real athletes are open, you bring your athletes in.</p>
+
+  <div class="guide-stage legal-section">
+    <h2>Stage 1: set up and practise</h2>
+    <p class="when">From the day your account opens</p>
+    <ul>
+      <li><strong>Sign in</strong> at <a href="https://entrayn.app">entrayn.app</a> with the email we set you up with, and set your password.</li>
+      <li><strong>Settings:</strong> add your name, and your logo if you have one.</li>
+      <li><strong>Add a practice athlete on an email address you own.</strong> On Today, press <span class="btnname">+ Add client</span> (on a laptop, <span class="btnname">Add client</span>). Use a made-up name and your own second address, for example <code>yourname+practice@gmail.com</code> (most email services deliver &ldquo;+&rdquo; addresses to your normal inbox). Finish with <span class="btnname">Send invite</span>: the invite comes to you, so no one else is involved. Opening it on your phone also shows you exactly what your athletes will see.</li>
+      <li><strong>Plan their season:</strong> open the athlete, then the <span class="btnname">Training Horizon</span>. Choose an event, a &ldquo;ready by&rdquo; date, or ongoing, then press <span class="btnname">+ Add block</span>.</li>
+      <li><strong>Build the block:</strong> click a group on a day and type an exercise, or pick one from the library on the left. Set sets, reps and rest.
+        <ul>
+          <li>Got a session written somewhere else? On an empty day, use <span class="btnname">Paste your session</span>.</li>
+          <li>A green line confirms each change, with <span class="btnname">Undo</span>.</li>
+        </ul>
+      </li>
+      <li><strong>Aim for this:</strong> a block for your practice athlete, laid out across their season, in under 10 minutes.</li>
+    </ul>
+  </div>
+
+  <div class="guide-stage legal-section">
+    <h2>Stage 2: your real athletes</h2>
+    <p class="when">When we email you &ldquo;you can invite your athletes now&rdquo;</p>
+    <ul>
+      <li><strong>Add each athlete</strong> the same way, with their own email, and finish with <span class="btnname">Send invite</span>, the last button of the Add client screens. They get an email, set a password, and answer a few questions about their goal, training days, injuries and where they train.</li>
+      <li><strong>Health answers are theirs to share.</strong> Each athlete is asked whether to share their health information with you: injuries, conditions, movements to avoid, the doctor or physio clearance answer, and their check-in answers and notes (sleep, stress, pain).
+        <ul>
+          <li>Until they agree, you&rsquo;ll see &ldquo;Not enough information to judge health&rdquo;, and their questionnaire says their health information is awaiting their confirmation.</li>
+          <li>That&rsquo;s expected. Check with them directly about injuries before training.</li>
+        </ul>
+      </li>
+      <li><strong>Today</strong> shows who needs you first, whose plan is running out, and who&rsquo;s training today, with <span class="btnname">Start</span> to log a session for them.</li>
+      <li>When they log a session or a check-in, it shows on Today and on their page. Use <span class="btnname">Messages</span> if something needs a word.</li>
+    </ul>
+  </div>
+
+  <div class="legal-section">
+    <h2>End of your first week with real athletes</h2>
+    <p>A 15-minute call with us. What saved you time? What got in the way? What looked wrong?</p>
+  </div>
+
+  <div class="legal-section">
+    <h2>If something goes wrong</h2>
+    <ul>
+      <li>Write to <a href="mailto:hello@entrayn.app">hello@entrayn.app</a>. We reply within 2 working days.</li>
+      <li>If athlete data looks lost or wrong, tell us straight away and don&rsquo;t try to fix it.</li>
+      <li>To delete an account: Settings &rarr; Your data &rarr; Delete my account.</li>
+    </ul>
+  </div>
+</div>
+
+<footer>
+  <img src="/brand/entrayn-logo-stacked-reversed.svg" width="150" height="67" alt="Entrayn — Progress that compounds" style="opacity:0.7;">
+  <div class="footer-right">
+    <span class="footer-copy">© 2026 Entrayn Pty Ltd. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+      <a href="/cookies">Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{
+  document.querySelector('nav').style.boxShadow = window.scrollY>10 ? '0 1px 20px rgba(0,0,0,.06)' : 'none';
+});
+</script>
+</body>
+</html>
